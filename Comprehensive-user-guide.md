@@ -1,0 +1,2 @@
+# WikiDAT comprehensive user guide
+The aim of this document is to provide a user guide explaining all possible options to configure WikiDAT execution in great detail. This includes comments on sensible selection of parallel number of tasks to be executed (according to the system resources), known issues and/or caveats regarding data extraction and preparation, etc.
