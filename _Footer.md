@@ -1,1 +1,1 @@
-**WikiDAT**: Wikipedia Data Analysis Tooolkit. (CC-BY-SA 3.0) Felipe Ortega.
+**WikiDAT**: Wikipedia Data Analysis Tooolkit. [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) Felipe Ortega.
