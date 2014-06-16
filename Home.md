@@ -1,13 +1,16 @@
+# Wikipedia Data Analysis Toolkit
 Welcome to the WikiDAT wiki!
 
-# Installation and user guide
+## Installation and user guide
 * [Installation guide]
 * [Quick start guide]
 * [Comprehensive user guide]
 
-# Documentation
+## Documentation
+### Development docs
 * [Database schema]
 * [Example metrics and queries]
 * [Example plug-ins]
 
+### Procedural docs
 * [Companion guide for Wikipedia data analysis]
