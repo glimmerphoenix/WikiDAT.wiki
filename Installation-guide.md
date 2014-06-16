@@ -2,6 +2,30 @@
 This page provides step-by-step information to install WikiDAT in your system. Please, feel free to include any comments or changes to improve this documentation.
 
 ## Hardware requirements
+WikiDAT has been designed to run even on modest hardware. Dump files are usually processed _on the fly_, as data are decompressed in a stream. Thus, it should be enough to make sure that you have enough disk space to store extracted information locally.
+
+### CPU and memory requirements
+There are no absolute minimum requirements regarding CPU or memory. WikiDAT itself consumes less than 200MB of memory, even with large Wikipedia languages. However, your local database may require more memory (and additional configuration) to import extracted information quickly.
+
+**The following hardware requirements are recommended** to ensure a fluent [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) process:
+
+* Intel Core i7 CPU (or comparable).
+* At least 8GB RAM (DDR3, 1600 MHz); mostly for your local DB.
+* A Solid-State Disk unit, to speed up data loading.
+
+### Disk Storage requirements
+Disk space requirements depend on the number and size of the projects you intend to analyze. For instance, to analyze the complete history dump (all revisions for each page) of the English Wikipedia, it is recommended to have at least 150 GB of free disk space. The following is a (non-exhaustive) list of recommended disk space to analyze some Wikipedia languages:
+
+* English Wikipedia (enwiki): _SIZE_
+* German Wikipedia (dewiki): _SIZE_
+* French Wikipedia (frwiki): _SIZE_
+* Spanish Wikipedia (eswiki): _SIZE_
+* Polish Wikipedia (plwiki): _SIZE_
+* Italian Wikipedia (itwiki): _SIZE_
+* Japanese Wikipedia (jawiki): _SIZE_
+* Dutch Wikipedia (nlwiki): _SIZE_
+* Portuguese Wikipedia (ptwiki): _SIZE_
+* Russian Wikipedia (ruwiki): _SIZE_
 
 ## Software dependencies
 
