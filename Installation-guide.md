@@ -28,10 +28,52 @@ Disk space requirements depend on the number and size of the projects you intend
 * Russian Wikipedia (ruwiki): _SIZE_
 
 ## Software dependencies
+**IMPORTANT**: WikiDAT has only been tested with Python 2.7. Python 3 is not supported yet, although plans to address this issue have already been outlined.
+
+The following **software dependencies** must be met before installing WikiDAT on your system:
+
+* MySQL (>= v5.5.x) or MariaDB (>= 5.5.x || >= v10.0.x).
+* The [Python](https://www.python.org/download/) programming language (>= v2.7.x and < 3).
+* The following _Python packages_ (PyPI installation recommended with `easy_install` or `pip`):
+    * MySQLdb (>= v1.2.3).
+    * lxml (>= v3.3.1-0).
+    * requests (>= v2.2.1).
+    * beautifulsoup4 (>= v4.2.1).
+* The [R](http://www.r-project.org/) programming language.
+* The following _R packages_ (available from CRAN):
+    * RMySQL: Connect to MySQL databases from R.
+    * Hmisc: Frank Harrell's miscelaneous functions.
+    * car: Companion library for "R Companion to Applied Regression", 2nd ed.
+    * ineq: Calcualte inequality metrics and graphics.
+    * ggplot2: A wonderful library to create appealing graphics in R.
+    * eha: Library for event history and survival analysis.
+    * zoo: Library to handle time series data. 
 
 ## Installation procedures
 
 ### GNU/Linux (Ubuntu)
+1. Install `pip`:
+
+         $ sudo apt-get install python-pip
+
+2. Install or update all Python dependencies listed above:
+
+         $ sudo pip install -U MySQL-python
+         $ sudo pip install -U lxml
+         $ sudo pip install -U requests
+         $ sudo pip install -U beautifulsoup4
+
+3. Install R, then all required R packages:
+
+         > install.packages(c('RMySQL', 'Hmisc', 'car', 'ineq', 'ggplot2', 'eha', 'zoo'), dep=T)
+
+4. Clone the latest stable version of WikiDAT on your local machine:
+
+         $ git clone https://github.com/glimmerphoenix/WikiDAT.git
+
+5. Move to the `WikiDAT/wikidat` directory and run the program (example with `furwiki`):
+
+         WikiDAT/wikidat$ python main.py
 
 ### Windows
 _To be created_
