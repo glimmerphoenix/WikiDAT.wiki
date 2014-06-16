@@ -3,7 +3,7 @@ Welcome to the WikiDAT wiki!
 
 ## Installation and user guide
 * [Installation guide](https://github.com/glimmerphoenix/WikiDAT/wiki/Installation-guide)
-* [Quick start guide]
+* [Quick start guide](https://github.com/glimmerphoenix/WikiDAT/wiki/Quick-start-guide)
 * [Comprehensive user guide]
 
 ## Documentation
