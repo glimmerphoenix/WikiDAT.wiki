@@ -8,6 +8,7 @@ Welcome to the WikiDAT wiki!
 
 ## Documentation
 ### Development docs
+* [Developer's guide]
 * [Database schema]
 * [Example metrics and queries]
 * [Example plug-ins]
