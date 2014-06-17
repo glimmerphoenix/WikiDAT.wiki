@@ -39,6 +39,7 @@ The following **software dependencies** must be met before installing WikiDAT on
     * lxml (>= v3.3.1-0).
     * requests (>= v2.2.1).
     * beautifulsoup4 (>= v4.2.1).
+    * configparser (>= v3.3.0r2).
 * The [R](http://www.r-project.org/) programming language.
 * The following _R packages_ (available from CRAN):
     * RMySQL: Connect to MySQL databases from R.
