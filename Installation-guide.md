@@ -63,6 +63,7 @@ The following **software dependencies** must be met before installing WikiDAT on
          $ sudo pip install -U lxml
          $ sudo pip install -U requests
          $ sudo pip install -U beautifulsoup4
+         $ sudo pip install -U configparser
 
 3. Install R, then all required R packages:
 
