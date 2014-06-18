@@ -54,7 +54,7 @@ The following **software dependencies** must be met before installing WikiDAT on
 
 ## Installation procedures
 
-### GNU/Linux (Ubuntu)
+### GNU/Linux (Ubuntu/Debian)
 0. Install `pip` (if required):
 
          $ sudo apt-get install python-pip
