@@ -82,7 +82,13 @@ The following **software dependencies** must be met before installing WikiDAT on
 
          $ git clone https://github.com/glimmerphoenix/WikiDAT.git
 
-6. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
+6. If you are not working with `virtualenv` in Python, make sure that your environment variable `PYTHONPATH` points to the cloned WikiDAT directory:
+
+         $ export PYTHONPATH=$PYTHONPATH:path/to/WikiDAT
+
+You can add this line to the end of your `.bashrc` file to make these changes permanent.
+
+7. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
 
          WikiDAT/wikidat$ python main.py
 
