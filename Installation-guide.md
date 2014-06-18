@@ -73,9 +73,11 @@ The following **software dependencies** must be met before installing WikiDAT on
 
          $ git clone https://github.com/glimmerphoenix/WikiDAT.git
 
-5. Move to the `WikiDAT/wikidat` directory and run the program (example with `furwiki`):
+5. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
 
          WikiDAT/wikidat$ python main.py
+
+Please, refer to the [Quick start guide](https://github.com/glimmerphoenix/WikiDAT/wiki/Quick-start-guide) for more information about how to quickly customize the execution of WikiDAT for your own wishes.
 
 ### Windows
 _To be created_
