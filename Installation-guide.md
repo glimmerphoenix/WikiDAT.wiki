@@ -41,7 +41,7 @@ The following **software dependencies** must be met before installing WikiDAT on
     * beautifulsoup4 (>= v4.2.1)
     * configparser (>= v3.3.0r2)
     * pyzmq (>= v14.3.0)
-* The 0MQ (ZeroMQ) message queuing.
+* The [0MQ](http://zeromq.org/) (ZeroMQ) message queuing.
 * The [R](http://www.r-project.org/) programming language.
 * The following _R packages_ (available from CRAN):
     * RMySQL: Connect to MySQL databases from R.
@@ -68,7 +68,7 @@ The following **software dependencies** must be met before installing WikiDAT on
          $ sudo pip install -U configparser
          $ sudo pip install -U pyzmq
 
-2. Install ZeroMQ (0MQ):
+2. [Install 0MQ](http://zeromq.org/distro:debian) (ZeroMQ):
 
          $ sudo apt-get install libzmq3
 
