@@ -21,4 +21,16 @@ Please, refer to the following section to learn more about the different configu
 
 ## Understanding the configuration file
 
+You can always refer to the [latest version](https://github.com/glimmerphoenix/WikiDAT/blob/master/wikidat/config.ini) of the example configuration file to obtain a list of accepted parameters in WikiDAT.
+
+The parameters are organized in three different _sections_:
+### General
+Parameters affecting general features.
+
+### Database
+Parameters affecting database-related features.
+
+### ETL
+Parameters affecting the Extract-Transform-Load process.
+
 ## Understanding the ETL process(es)
