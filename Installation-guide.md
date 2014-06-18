@@ -35,11 +35,13 @@ The following **software dependencies** must be met before installing WikiDAT on
 * MySQL (>= v5.5.x) or MariaDB (>= 5.5.x || >= v10.0.x).
 * The [Python](https://www.python.org/download/) programming language (>= v2.7.x and < 3).
 * The following _Python packages_ (PyPI installation recommended with `easy_install` or `pip`):
-    * MySQLdb (>= v1.2.3).
-    * lxml (>= v3.3.1-0).
-    * requests (>= v2.2.1).
-    * beautifulsoup4 (>= v4.2.1).
-    * configparser (>= v3.3.0r2).
+    * MySQLdb (>= v1.2.3)
+    * lxml (>= v3.3.1-0)
+    * requests (>= v2.2.1)
+    * beautifulsoup4 (>= v4.2.1)
+    * configparser (>= v3.3.0r2)
+    * pyzmq (>= v14.3.0)
+* The 0MQ (ZeroMQ) message queuing.
 * The [R](http://www.r-project.org/) programming language.
 * The following _R packages_ (available from CRAN):
     * RMySQL: Connect to MySQL databases from R.
@@ -53,17 +55,22 @@ The following **software dependencies** must be met before installing WikiDAT on
 ## Installation procedures
 
 ### GNU/Linux (Ubuntu)
-1. Install `pip`:
+0. Install `pip` (if required):
 
          $ sudo apt-get install python-pip
 
-2. Install or update all Python dependencies listed above:
+1. Install or update all Python dependencies listed above:
 
          $ sudo pip install -U MySQL-python
          $ sudo pip install -U lxml
          $ sudo pip install -U requests
          $ sudo pip install -U beautifulsoup4
          $ sudo pip install -U configparser
+         $ sudo pip install -U pyzmq
+
+2. Install ZeroMQ (0MQ):
+
+         $ sudo apt-get install libzmq3
 
 3. Install R, then all required R packages:
 
