@@ -86,7 +86,7 @@ The following **software dependencies** must be met before installing WikiDAT on
 
          $ export PYTHONPATH=$PYTHONPATH:path/to/WikiDAT
 
-You can add this line to the end of your `.bashrc` file to make these changes permanent.
+    You can add this line to the end of your `.bashrc` file to make these changes permanent.
 
 7. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
 
