@@ -55,11 +55,11 @@ The following **software dependencies** must be met before installing WikiDAT on
 ## Installation procedures
 
 ### GNU/Linux (Ubuntu/Debian)
-0. Install `pip` (if required):
+1. Install `pip` (if required):
 
          $ sudo apt-get install python-pip
 
-1. Install or update all Python dependencies listed above:
+2. Install or update all Python dependencies listed above:
 
          $ sudo pip install -U MySQL-python
          $ sudo pip install -U lxml
@@ -68,19 +68,19 @@ The following **software dependencies** must be met before installing WikiDAT on
          $ sudo pip install -U configparser
          $ sudo pip install -U pyzmq
 
-2. [Install 0MQ](http://zeromq.org/distro:debian) (ZeroMQ):
+3. [Install 0MQ](http://zeromq.org/distro:debian) (ZeroMQ):
 
          $ sudo apt-get install libzmq3
 
-3. Install R, then all required R packages:
+4. Install R, then all required R packages:
 
          > install.packages(c('RMySQL', 'Hmisc', 'car', 'ineq', 'ggplot2', 'eha', 'zoo'), dep=T)
 
-4. Clone the latest stable version of WikiDAT on your local machine:
+5. Clone the latest stable version of WikiDAT on your local machine:
 
          $ git clone https://github.com/glimmerphoenix/WikiDAT.git
 
-5. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
+6. Then, change to the `WikiDAT/wikidat` directory. You should **modify** the default `config.ini` file to indicate a **valid user and password** to connect to your local database. Finally, to run the program  execute the `main.py` file. This will run the whole process for the case of `scowiki`. 
 
          WikiDAT/wikidat$ python main.py
 
