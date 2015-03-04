@@ -44,3 +44,6 @@ Parameters affecting the Extract-Transform-Load process for dumps containing rec
 
 * **log_fan** (Positive Integer): Number of worker processes to handle extracted `logitem` elements.
 * **log_cache_size** (Positive Integer): Number of rows that will be stored with `logitem` information in a temporal file before it is uploaded to the local database.
+
+
+[Table of content](https://github.com/glimmerphoenix/WikiDAT/wiki/Quick-start-guide) | [(Prev) Default execution](https://github.com/glimmerphoenix/WikiDAT/wiki/Default-program-execution)  | [(Next) Understanding ETL](https://github.com/glimmerphoenix/WikiDAT/wiki/Understanding-ETL)
