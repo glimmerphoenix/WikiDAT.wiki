@@ -34,6 +34,7 @@ Disk space requirements depend on the number and size of the projects you intend
 
 The following **software dependencies** must be met before installing WikiDAT on your system:
 
+**Data extraction**
 * MySQL (>= v5.5.x) or MariaDB (>= 5.5.x || >= v10.0.x).
 * The [Python](https://www.python.org/download/) programming language (>= v2.7.x and < 3).
 * The following _Python packages_ (PyPI installation recommended with `easy_install` or `pip`):
@@ -45,6 +46,8 @@ The following **software dependencies** must be met before installing WikiDAT on
     * pyzmq (>= v14.3.0)
     * ujson (>= v1.30)
 * The [0MQ](http://zeromq.org/) (ZeroMQ) message queuing.
+
+**Data analysis**
 * The [R](http://www.r-project.org/) programming language.
 * The following _R packages_ (available from CRAN):
     * RMySQL: Connect to MySQL databases from R.
@@ -54,6 +57,8 @@ The following **software dependencies** must be met before installing WikiDAT on
     * ggplot2: A wonderful library to create appealing graphics in R.
     * eha: Library for event history and survival analysis.
     * zoo: Library to handle time series data. 
+
+Since WikiDAT follows a modular design, you can just run the data extraction process and undertake the data analysis phase with any tool of your choice (e.g. NumPy/SciPy, Pandas or scikit-learn in Python).
 
 ## Installation procedures
 
