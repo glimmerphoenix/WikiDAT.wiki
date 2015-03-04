@@ -11,3 +11,5 @@ To customize the execution of WikiDAT for your own needs, it is recommended to c
     user@host:somepath/WikiDAT/wikidat$ python main.py --config_file config_local.ini
 
 Please, refer to the following sections to learn more about the different configuration options available in WikiDAT.
+
+[Table of content](https://github.com/glimmerphoenix/WikiDAT/wiki/Quick-start-guide) | [(Next) Configuration files](https://github.com/glimmerphoenix/WikiDAT/wiki/Configuration-files)
