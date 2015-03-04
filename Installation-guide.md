@@ -11,21 +11,23 @@ There are no absolute minimum requirements regarding CPU or memory. WikiDAT itse
 
 * Intel Core i7 CPU (or comparable).
 * At least 8GB RAM (DDR3, 1600 MHz); mostly for your local DB.
-* A Solid-State Disk unit, to speed up data loading.
+* At least one Solid-State Disk (SSD) drive, to speed up data loading.
 
 ### Disk Storage requirements
-Disk space requirements depend on the number and size of the projects you intend to analyze. For instance, to analyze the complete history dump (all revisions for each page) of the English Wikipedia, it is recommended to have at least 150 GB of free disk space. The following is a (non-exhaustive) list of recommended disk space to analyze some Wikipedia languages:
+Disk space requirements depend on the number and size of the projects you intend to analyze. For instance, to analyze the complete history dump (all revisions for each page) of the English Wikipedia, it is recommended to have at least 200 GB of free disk space (storing the compressed dump files as well as the DB tables). The following tables provides a (non-exhaustive) list of recommended disk space to analyze some Wikipedia languages:
 
-* English Wikipedia (enwiki): _SIZE_
-* German Wikipedia (dewiki): _SIZE_
-* French Wikipedia (frwiki): _SIZE_
-* Spanish Wikipedia (eswiki): _SIZE_
-* Polish Wikipedia (plwiki): _SIZE_
-* Italian Wikipedia (itwiki): _SIZE_
-* Japanese Wikipedia (jawiki): _SIZE_
-* Dutch Wikipedia (nlwiki): _SIZE_
-* Portuguese Wikipedia (ptwiki): _SIZE_
-* Russian Wikipedia (ruwiki): _SIZE_
+| Language             |   code   |  Recommended  storage space     |
+|----------------------|----------|-------------------:|
+| English Wikipedia    | enwiki   | ~ 200 GB           |
+| German Wikipedia     | dewiki   | ~ 60 GB            |
+| French Wikipedia     | frwiki   | ~ 50 GB            |
+| Spanish Wikipedia    | eswiki   | ~ 24 GB            |
+| Polish Wikipedia     | plwiki   | ~ 18 GB            |
+| Italian Wikipedia    | itwiki   | ~ 24 GB            |
+| Japanese Wikipedia   | jawiki   | ~ 21 GB            |
+| Dutch Wikipedia      | nlwiki   | ~ 18 GB            |
+| Portuguese Wikipedia | ptwiki   | ~ 18 GB            |
+| Russian Wikipedia    | ruwiki   | ~ 32 GB            |
 
 ## Software dependencies
 **IMPORTANT**: WikiDAT has only been tested with Python 2.7. Python 3 is not supported yet, although plans to address this issue have already been outlined.
