@@ -63,6 +63,8 @@ Since WikiDAT follows a modular design, you can just run the data extraction pro
 ## Installation procedures
 
 ### GNU/Linux (Ubuntu 13.10, 14.04) (Debian 7.0)
+The following steps install all software dependencies required for both data extraction and data analysis with WikiDAT.
+
 1. Install `pip` (if required):
 
          $ sudo apt-get install python-pip
