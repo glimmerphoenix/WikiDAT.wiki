@@ -2,7 +2,7 @@
 This page provides step-by-step information to install WikiDAT in your system. Please, feel free to include any comments or changes to improve this documentation.
 
 ## Hardware requirements
-WikiDAT has been designed to run even on modest hardware. Dump files are usually processed _on the fly_, as data are decompressed in a stream. Thus, it should be enough to make sure that you have enough disk space to store extracted information locally.
+WikiDAT has been designed to run even on modest hardware. Dump files are processed _on the fly_, working with data streams as the files are decompressed. Thus, it should be enough to make sure that you have enough disk space to store extracted information locally.
 
 ### CPU and memory requirements
 There are no absolute minimum requirements regarding CPU or memory. WikiDAT itself consumes less than 200MB of memory, even with large Wikipedia languages. However, your local database may require more memory (and additional configuration) to import extracted information quickly.
