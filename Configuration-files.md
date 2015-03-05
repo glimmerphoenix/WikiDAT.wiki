@@ -1,8 +1,8 @@
 You can always refer to the [latest version](https://github.com/glimmerphoenix/WikiDAT/blob/master/wikidat/config.ini) of the example configuration file to obtain a list of accepted parameters in WikiDAT.
 
-## How to disable ETL processes
+## How to configure ETL processes
 
-To skip any of the several [ETL processes](https://github.com/glimmerphoenix/WikiDAT/wiki/Understanding-ETL) implemented in WikiDAT, simply comment out the corresponding section in the configuration file. For example, if you are just interested in extracting information from administrative events (`logging` table in MediaWiki), just remove or comment all other `[ETL:*]` sections in the configuration file template.
+To skip any of the several [ETL processes](https://github.com/glimmerphoenix/WikiDAT/wiki/Understanding-ETL) implemented in WikiDAT, simply comment out the corresponding section in the configuration file. For example, if you are just interested in extracting information from administrative events (`logging` table in MediaWiki), just remove or comment all other `[ETL:*]` sections in the configuration file template. See below for a complete description of the different ETL processes currently implemented.
 
 ## Understanding the configuration file
 
