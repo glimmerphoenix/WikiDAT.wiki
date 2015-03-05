@@ -6,7 +6,7 @@ To skip any of the several [ETL processes](https://github.com/glimmerphoenix/Wik
 
 ## Understanding the configuration file
 
-Configuration parameters are organized in several different _sections_:
+Configuration parameters are organized in several _sections_:
 
 ### General
 Parameters affecting general features.
