@@ -8,7 +8,7 @@ Once a valid user and password for your local database is provided, open a comma
 
 To customize the execution of WikiDAT for your own needs, it is recommended to create a separate _.ini_ file. You can achive this copying the template from the example `config.ini` file and providing a different file name, for instance `config_local.ini`. To use this new file, we must let the program know where to look up for the new configuration with the `-c` or `--config_file` command-line option:
 
-    user@host:somepath/WikiDAT/wikidat$ python main.py --config_file config_local.ini
+    user@host:somepath/WikiDAT/wikidat$ python main.py --conf_file config_local.ini
 
 Please, refer to the following sections to learn more about the different configuration options available in WikiDAT.
 
